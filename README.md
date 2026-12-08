@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/aman4402/leetcode-solution-/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/aman4402/leetcode-solution-/tree/master/0633-sum-of-square-numbers) |
+| [0647-palindromic-substrings](https://github.com/aman4402/leetcode-solution-/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/aman4402/leetcode-solution-/tree/master/0844-backspace-string-compare) |
 | [0922-sort-array-by-parity-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0922-sort-array-by-parity-ii) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/aman4402/leetcode-solution-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/aman4402/leetcode-solution-/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/aman4402/leetcode-solution-/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/aman4402/leetcode-solution-/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/aman4402/leetcode-solution-/tree/master/0796-rotate-string) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/aman4402/leetcode-solution-/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/aman4402/leetcode-solution-/tree/master/0410-split-array-largest-sum) |
+| [0647-palindromic-substrings](https://github.com/aman4402/leetcode-solution-/tree/master/0647-palindromic-substrings) |
 | [0940-distinct-subsequences-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0940-distinct-subsequences-ii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/aman4402/leetcode-solution-/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Stack
