@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/aman4402/leetcode-solution-/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/aman4402/leetcode-solution-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/aman4402/leetcode-solution-/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/aman4402/leetcode-solution-/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/aman4402/leetcode-solution-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/aman4402/leetcode-solution-/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/aman4402/leetcode-solution-/tree/master/0189-rotate-array) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/aman4402/leetcode-solution-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/aman4402/leetcode-solution-/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/aman4402/leetcode-solution-/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aman4402/leetcode-solution-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/aman4402/leetcode-solution-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/aman4402/leetcode-solution-/tree/master/0152-maximum-product-subarray) |
@@ -568,4 +570,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/aman4402/leetcode-solution-/tree/master/0287-find-the-duplicate-number) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/aman4402/leetcode-solution-/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
