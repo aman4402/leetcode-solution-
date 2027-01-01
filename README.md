@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/aman4402/leetcode-solution-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aman4402/leetcode-solution-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aman4402/leetcode-solution-/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/aman4402/leetcode-solution-/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aman4402/leetcode-solution-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/aman4402/leetcode-solution-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aman4402/leetcode-solution-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/aman4402/leetcode-solution-/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/aman4402/leetcode-solution-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/aman4402/leetcode-solution-/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/aman4402/leetcode-solution-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aman4402/leetcode-solution-/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/aman4402/leetcode-solution-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/aman4402/leetcode-solution-/tree/master/0171-excel-sheet-column-number) |
@@ -574,4 +576,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/aman4402/leetcode-solution-/tree/master/0070-climbing-stairs) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aman4402/leetcode-solution-/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
